@@ -1,0 +1,10 @@
+streamlit
+pypdf
+langchain
+sentence-transformers==2.7.0
+transformers==4.41.2
+torch==2.2.2
+faiss-cpu
+numpy
+groq
+python-dotenv
